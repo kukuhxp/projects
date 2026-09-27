@@ -8,11 +8,9 @@ Menariknya, ada paradoks:
 
 > Kepastian ekonomi bukan ketiadaan ketidakpastian, melainkan kemampuan menghadapi ketidakpastian.
 
+Ekonomi selalu menghadapi perubahan suku bunga, nilai tukar, harga komoditas, kebijakan, perang, teknologi, dll. IMF sendiri menekankan bahwa kita tidak bisa mengetahui dengan pasti seperti apa ekonomi masa depan; yang bisa dilakukan adalah menjaga stabilitas dan membangun kerangka kebijakan yang kredibel untuk menghadapi guncangan. 
 
-
-Ekonomi selalu menghadapi perubahan—suku bunga, nilai tukar, harga komoditas, kebijakan, perang, teknologi, dll. IMF sendiri menekankan bahwa kita tidak bisa mengetahui dengan pasti seperti apa ekonomi masa depan; yang bisa dilakukan adalah menjaga stabilitas dan membangun kerangka kebijakan yang kredibel untuk menghadapi guncangan. 
-
-Jadi kalau pertanyaanmu “apakah benar-benar ada kondisi ekonomi yang pasti?”, jawabannya:
+Jadi kalau pertanyaanmu _“apakah benar-benar ada kondisi ekonomi yang pasti?”,_ jawabannya:
 
 Tidak ada kepastian absolut. Yang ada adalah tingkat kepastian/ketahanan yang lebih tinggi atau lebih rendah.
 
